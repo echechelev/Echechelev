@@ -1,4 +1,9 @@
-👋 Привет, я Евгений — QA Automation Engineer, SDET и Архитектор фреймворков
+<p align="center">
+  <img src="banner.svg" alt="Cassandra Banner" width="100%">
+</p>
+
+
+### 👋 Привет, я Евгений. Рад, что ты заглянул.
 ---
 ## 🖥️ Мой путь в IT: от Junior Support до Архитектора AQA-систем
 
