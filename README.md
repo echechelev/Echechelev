@@ -90,6 +90,7 @@
 ![Selenoid](https://img.shields.io/badge/Selenoid-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Allure](https://img.shields.io/badge/Allure-EF5B0C?style=for-the-badge&logo=allure&logoColor=white)
 ![POM](https://img.shields.io/badge/Page_Object_Model-6C63FF?style=for-the-badge)
+![SDPO](https://img.shields.io/badge/SDPO-9D4EDD?style=for-the-badge&logoColor=white)
 
 ### 🧪 Testing & QA
 ![UI Testing](https://img.shields.io/badge/UI_Testing-4CAF50?style=for-the-badge&logo=cypress&logoColor=white)
