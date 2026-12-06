@@ -48,6 +48,6 @@
     <!-- Статус -->
     <circle cx="50" cy="180" r="4" fill="#4caf50"/>
     <text x="65" y="185" font-family="monospace" font-size="12" fill="#4caf50">
-      Open to new challenges
+      Ready for new missions
     </text>
   </svg>
