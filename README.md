@@ -1,7 +1,6 @@
 <p align="center">
     <img src="banner.svg?v=2" alt="Cassandra Banner" width="100%">
 </p>
----
 
 ### 👋 Привет, я Евгений. Рад, что ты заглянул.
 ---
