@@ -1,7 +1,7 @@
-<img width="1201" height="376" alt="image" src="https://github.com/user-attachments/assets/b802a08a-5a71-4602-b15a-3eceab84ed91" /><p align="center">
-  <img src="banner.svg?v=2" alt="Cassandra Banner" width="100%">
+<p align="center">
+    <img src="banner.svg?v=2" alt="Cassandra Banner" width="100%">
 </p>
-
+---
 
 ### 👋 Привет, я Евгений. Рад, что ты заглянул.
 ---
