@@ -5,7 +5,7 @@
 
 ### 👋 Привет, я Евгений. Рад, что ты заглянул.
 ---
-## 🖥️ Мой путь в IT: от Junior Support до Архитектора AQA-систем
+## 🖥️ Мой путь в IT: от Junior Support до Архитектора систем автоматизации
 
 *   🎧 **Год 0–1: Junior Support (Финтех)**
     Вошёл в IT. Научился понимать, как пользователи ломают системы, и развил эмпатию к конечному клиенту.
@@ -45,11 +45,11 @@
 *   📊 **Product Manager:** Формирование видения продукта, приоритизация задач, определение целевой аудитории и бизнес-целей.
 *   🔍 **Аналитик:** Проектирование бизнес-логики, пользовательских сценариев и функциональных требований.
 *   🏛️ **Архитектор:** Проектирование структуры системы, выбор технологического стека и паттернов проектирования (SDPO, CAS).
-*   🎨 **Frontend Developer:** Реализация пользовательского интерфейса на Quasar/Vue, создание космического UI/UX дизайна.
+*   🎨 **Frontend Developer:** Разработка интерфейса на чистом HTML/CSS/JS и создание космического UI/UX.
 *   ⚙️ **Backend Developer:** Проектирование серверной логики, API-контрактов и структуры данных (запланировано в Roadmap).
 *   🧪 **QA Engineer:** Разработка стратегии тестирования, создание тест-кейсов и контроль качества на всех этапах.
 *   🤖 **AQA Engineer:** Автоматизация тестирования, разработка фреймворка и интеграция в CI/CD.
----
+*   🛠 **DevOps & Infrastructure:** Сборка и настройка Ubuntu-сервера: подготовка изолированного окружения для запуска автотестов.
 
 ## 🔧 Чем я занимаюсь сейчас
 
@@ -82,17 +82,46 @@
 ---
 
 ## 🛠 Технологический стек
+
+### 🤖 Automation & Frameworks
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-2E8B57?style=for-the-badge&logo=pytest&logoColor=white)
 ![Selene](https://img.shields.io/badge/Selene-FF6B6B?style=for-the-badge&logo=selenium&logoColor=white)
+![Selenoid](https://img.shields.io/badge/Selenoid-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Allure](https://img.shields.io/badge/Allure-EF5B0C?style=for-the-badge&logo=allure&logoColor=white)
+![POM](https://img.shields.io/badge/Page_Object_Model-6C63FF?style=for-the-badge)
+
+### 🧪 Testing & QA
+![UI Testing](https://img.shields.io/badge/UI_Testing-4CAF50?style=for-the-badge&logo=cypress&logoColor=white)
+![Functional Testing](https://img.shields.io/badge/Functional_Testing-2196F3?style=for-the-badge&logo=testing-library&logoColor=white)
+![Integration Testing](https://img.shields.io/badge/Integration_Testing-FF9800?style=for-the-badge&logo=testing-library&logoColor=white)
+![Regression Testing](https://img.shields.io/badge/Regression_Testing-9C27B0?style=for-the-badge&logo=testing-library&logoColor=white)
+![Edge Cases](https://img.shields.io/badge/Edge_Case_Analysis-F44336?style=for-the-badge&logo=bugcrowd&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=rest-api&logoColor=white)
+![DevTools](https://img.shields.io/badge/DevTools-424242?style=for-the-badge&logo=google-chrome&logoColor=white)
+
+### 🗄️ Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![Sybase](https://img.shields.io/badge/Sybase-005691?style=for-the-badge&logo=sap&logoColor=white)
+
+### 🛠️ Infrastructure & DevOps
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+
+### 📋 Tools & Collaboration
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
-![UI Testing](https://img.shields.io/badge/UI_Testing-4CAF50?style=for-the-badge&logo=cypress&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+### 🎯 Methodology & Leadership
+![Agile](https://img.shields.io/badge/Agile-0052CC?style=for-the-badge&logo=agile&logoColor=white)
+![Code Review](https://img.shields.io/badge/Code_Review-6C63FF?style=for-the-badge&logo=github&logoColor=white)
+![Mentoring](https://img.shields.io/badge/Mentoring-FF6B6B?style=for-the-badge&logo=google-classroom&logoColor=white)
+![MSA](https://img.shields.io/badge/Microservices-FF6600?style=for-the-badge&logo=amazon-aws&logoColor=white)
